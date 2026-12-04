@@ -4,7 +4,8 @@
 
 </div>
 
-<img width="2160" height="1620" alt="1000005641" src="https://github.com/user-attachments/assets/7718bdd9-a462-4485-9334-1274ca9b29eb" />
+<img width="2160" height="1620" alt="1000005642" src="https://github.com/user-attachments/assets/f180589b-c723-41af-9653-841a33a41d58" />
+
 
 
 <p align="center">talk to me if you like naruto please im desperate</p>
