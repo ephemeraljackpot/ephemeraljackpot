@@ -11,5 +11,6 @@
 
 
 <p align="center">talk to me if you like naruto please im desperate</p>
+<p align="center">if you make drugs your entire personality please shut up </p>
 <p align="center">art you typically see here is by me</p>
 <p align="center">discord: sepulchralcessation</p>
