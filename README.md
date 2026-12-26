@@ -4,8 +4,7 @@
 
 </div>
 
-<img width="1194" height="1251" alt="1000005795" src="https://github.com/user-attachments/assets/27f724ff-619b-4205-9262-2d836857162b" />
-
+<img width="1194" height="1251" alt="1000005856" src="https://github.com/user-attachments/assets/3ca92ab7-6419-4aa9-ba9d-5160e65a1a72" />
 
 
 
